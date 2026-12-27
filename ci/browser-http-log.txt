@@ -1,0 +1,14 @@
+127.0.0.1 - - [27/Dec/2026 19:36:23] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:36:23] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:36:30] "GET /index.html?pingus-smoke=1 HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:36:30] "GET /pingus.css HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:36:30] code 404, message File not found
+127.0.0.1 - - [27/Dec/2026 19:36:30] "GET /sdk.js HTTP/1.1" 404 -
+127.0.0.1 - - [27/Dec/2026 19:36:30] "GET /bootstrap.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:36:30] "GET /pingus.js HTTP/1.1" 200 -
+127.0.0.1 - - [27/Dec/2026 19:36:32] code 404, message File not found
+127.0.0.1 - - [27/Dec/2026 19:36:32] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [27/Dec/2026 19:36:32] code 404, message File not found
+127.0.0.1 - - [27/Dec/2026 19:36:32] "GET /__pingus_ready__ HTTP/1.1" 404 -
+127.0.0.1 - - [27/Dec/2026 19:36:32] code 404, message File not found
+127.0.0.1 - - [27/Dec/2026 19:36:32] "GET /favicon.ico HTTP/1.1" 404 -
