@@ -1,22 +1,22 @@
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /persistence-smoke.html HTTP/1.1" 200 -
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /persistence-smoke.html HTTP/1.1" 200 -
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /persistence-smoke.html?pingus-persistence-smoke=1 HTTP/1.1" 200 -
-127.0.0.1 - - [01/Jan/2027 22:07:54] code 404, message File not found
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /sdk.js HTTP/1.1" 404 -
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /pingus.js HTTP/1.1" 200 -
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /bootstrap.js HTTP/1.1" 200 -
-127.0.0.1 - - [01/Jan/2027 22:07:54] "GET /pingus.css HTTP/1.1" 200 -
-127.0.0.1 - - [01/Jan/2027 22:07:56] code 404, message File not found
-127.0.0.1 - - [01/Jan/2027 22:07:56] "GET /favicon.ico HTTP/1.1" 404 -
-127.0.0.1 - - [01/Jan/2027 22:07:57] code 404, message File not found
-127.0.0.1 - - [01/Jan/2027 22:07:57] "GET /favicon.ico HTTP/1.1" 404 -
-127.0.0.1 - - [01/Jan/2027 22:08:00] "GET /persistence-smoke.html?pingus-persistence-smoke=1 HTTP/1.1" 304 -
-127.0.0.1 - - [01/Jan/2027 22:08:00] code 404, message File not found
-127.0.0.1 - - [01/Jan/2027 22:08:00] "GET /sdk.js HTTP/1.1" 404 -
-127.0.0.1 - - [01/Jan/2027 22:08:00] "GET /pingus.css HTTP/1.1" 304 -
-127.0.0.1 - - [01/Jan/2027 22:08:00] "GET /pingus.js HTTP/1.1" 304 -
-127.0.0.1 - - [01/Jan/2027 22:08:00] "GET /bootstrap.js HTTP/1.1" 304 -
-127.0.0.1 - - [01/Jan/2027 22:08:01] code 404, message File not found
-127.0.0.1 - - [01/Jan/2027 22:08:01] "GET /favicon.ico HTTP/1.1" 404 -
-127.0.0.1 - - [01/Jan/2027 22:08:01] code 404, message File not found
-127.0.0.1 - - [01/Jan/2027 22:08:01] "GET /__pingus_persist_success__?detail=(pingus-stats%20%0A%20%20(tutorial-startstory-seen%20%221%22)) HTTP/1.1" 404 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /persistence-smoke.html HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /persistence-smoke.html HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /persistence-smoke.html?pingus-persistence-smoke=1 HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /bootstrap.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] code 404, message File not found
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /sdk.js HTTP/1.1" 404 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /pingus.css HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2027 03:19:29] "GET /pingus.js HTTP/1.1" 200 -
+127.0.0.1 - - [02/Jan/2027 03:19:31] code 404, message File not found
+127.0.0.1 - - [02/Jan/2027 03:19:31] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [02/Jan/2027 03:19:32] code 404, message File not found
+127.0.0.1 - - [02/Jan/2027 03:19:32] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [02/Jan/2027 03:19:35] "GET /persistence-smoke.html?pingus-persistence-smoke=1 HTTP/1.1" 304 -
+127.0.0.1 - - [02/Jan/2027 03:19:35] "GET /bootstrap.js HTTP/1.1" 304 -
+127.0.0.1 - - [02/Jan/2027 03:19:35] "GET /pingus.js HTTP/1.1" 304 -
+127.0.0.1 - - [02/Jan/2027 03:19:35] "GET /pingus.css HTTP/1.1" 304 -
+127.0.0.1 - - [02/Jan/2027 03:19:35] code 404, message File not found
+127.0.0.1 - - [02/Jan/2027 03:19:35] "GET /sdk.js HTTP/1.1" 404 -
+127.0.0.1 - - [02/Jan/2027 03:19:36] code 404, message File not found
+127.0.0.1 - - [02/Jan/2027 03:19:36] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [02/Jan/2027 03:19:37] code 404, message File not found
+127.0.0.1 - - [02/Jan/2027 03:19:37] "GET /__pingus_persist_success__?detail=(pingus-stats%20%0A%20%20(tutorial-startstory-seen%20%221%22)) HTTP/1.1" 404 -
